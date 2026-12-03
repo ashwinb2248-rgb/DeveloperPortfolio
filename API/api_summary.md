@@ -1,7 +1,7 @@
 # API Summary
 
 ## 1. GitHub Users API
-- **Request:** `curl -s https://api.github.com/users/ashwinb2248 | jq .`
+- **Request:** `curl -s https://api.github.com/users/ashwinb2248-rgb | jq .`
 - **Saved to:** `github_profile.json`
 - **Key fields:** `login`, `id`, `avatar_url`, `html_url`, `public_repos`, `followers`, `following`, `created_at`
 - **Use:** Returns public profile data for a GitHub account as JSON.

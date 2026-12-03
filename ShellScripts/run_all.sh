@@ -13,7 +13,7 @@ echo "Saving Linux command output..."
 } > Linux/commands_output.txt
 
 echo "Fetching API data..."
-curl -s https://api.github.com/users/ashwinb2248 | jq . > API/github_profile_curl.json
+curl -s https://api.github.com/users/ashwinb2248-rgb | jq . > API/github_profile_curl.json
 curl -s https://jsonplaceholder.typicode.com/posts | jq '.[0:5]' > API/sample_posts.json
 
 echo "Running scripts..."

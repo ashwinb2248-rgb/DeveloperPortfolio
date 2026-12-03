@@ -1,0 +1,23 @@
+======================================
+System Information Report
+Name: Ashwin Baghel
+Roll Number: 2601010049
+Date: Thu Dec  3 15:21:47 UTC 2026
+======================================
+
+CPU Information:
+CPU Model: AMD Ryzen 7 260 w/ Radeon 780M Graphics
+CPU Cores: 16
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       672Mi        10Gi       4.2Mi       477Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
+
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+     96 systemd-udevd    0.0
+      1 systemd          0.0
+    128 networkd-dispat  0.0
+
+Report generated successfully.

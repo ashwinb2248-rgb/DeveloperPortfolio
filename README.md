@@ -2,8 +2,8 @@
 
 Capstone project by **Ashwin Baghel** (Roll No. 2601010049), B.Tech Computer Science, K.R. Mangalam University, Batch 2026-2030.
 
-- **Live site:** https://ashwinb2248.github.io/DeveloperPortfolio/
-- **GitHub:** https://github.com/ashwinb2248
+- **Live site:** https://ashwinb2248-rgb.github.io/DeveloperPortfolio/
+- **GitHub:** https://github.com/ashwinb2248-rgb
 - **LinkedIn:** https://www.linkedin.com/in/ashwin-baghel-5a6a00430/
 
 ## Structure

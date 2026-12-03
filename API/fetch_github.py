@@ -5,7 +5,7 @@ Usage: python3 fetch_github.py
 import json
 import urllib.request
 
-USERNAME = "ashwinb2248"
+USERNAME = "ashwinb2248-rgb"
 URL = f"https://api.github.com/users/{USERNAME}"
 
 req = urllib.request.Request(URL, headers={"User-Agent": "DeveloperPortfolio"})
