@@ -1,0 +1,2 @@
+Placeholder. Run ./ShellScripts/run_all.sh on your machine to replace this file
+with the real output of whoami, pwd, uname -a, ls -la, df -h and date.
